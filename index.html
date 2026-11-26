@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Periodic Table</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <h1 class="page-title">The Periodic Table</h1>
+
+    <!-- Responsive horizontal scroll container for small screens -->
+    <div class="table-container">
+      <table class="periodic-table" id="periodicTable">
+        <tbody>
+          <!-- Row 1 -->
+          <tr>
+            <td class="element nonmetal" data-num="1" data-symbol="H" data-name="Hydrogen" data-category="Nonmetal">
+              <sup>1</sup><span>H</span>
+            </td>
+            <td class="empty" colspan="16"></td>
+            <td class="element noble-gas" data-num="2" data-symbol="He" data-name="Helium" data-category="Noble Gas">
+              <sup>2</sup><span>He</span>
+            </td>
+          </tr>
+
+          <!-- Row 2 -->
+          <tr>
+            <td class="element alkali-metal" data-num="3" data-symbol="Li" data-name="Lithium" data-category="Alkali Metal">
+              <sup>3</sup><span>Li</span>
+            </td>
+            <td class="element alkaline-earth" data-num="4" data-symbol="Be" data-name="Beryllium" data-category="Alkaline Earth Metal">
+              <sup>4</sup><span>Be</span>
+            </td>
+            <td class="empty" colspan="10"></td>
+            <td class="element metalloid" data-num="5" data-symbol="B" data-name="Boron" data-category="Metalloid">
+              <sup>5</sup><span>B</span>
+            </td>
+            <td class="element nonmetal" data-num="6" data-symbol="C" data-name="Carbon" data-category="Nonmetal">
+              <sup>6</sup><span>C</span>
+            </td>
+            <td class="element nonmetal" data-num="7" data-symbol="N" data-name="Nitrogen" data-category="Nonmetal">
+              <sup>7</sup><span>N</span>
+            </td>
+            <td class="element nonmetal" data-num="8" data-symbol="O" data-name="Oxygen" data-category="Nonmetal">
+              <sup>8</sup><span>O</span>
+            </td>
+            <td class="element halogen" data-num="9" data-symbol="F" data-name="Fluorine" data-category="Halogen">
+              <sup>9</sup><span>F</span>
+            </td>
+            <td class="element noble-gas" data-num="10" data-symbol="Ne" data-name="Neon" data-category="Noble Gas">
+              <sup>10</sup><span>Ne</span>
+            </td>
+          </tr>
+
+          <!-- Row 3 -->
+          <tr>
+            <td class="element alkali-metal" data-num="11" data-symbol="Na" data-name="Sodium" data-category="Alkali Metal">
+              <sup>11</sup><span>Na</span>
+            </td>
+            <td class="element alkaline-earth" data-num="12" data-symbol="Mg" data-name="Magnesium" data-category="Alkaline Earth Metal">
+              <sup>12</sup><span>Mg</span>
+            </td>
+            <td class="empty" colspan="10"></td>
+            <td class="element post-transition" data-num="13" data-symbol="Al" data-name="Aluminium" data-category="Post-transition Metal">
+              <sup>13</sup><span>Al</span>
+            </td>
+            <td class="element metalloid" data-num="14" data-symbol="Si" data-name="Silicon" data-category="Metalloid">
+              <sup>14</sup><span>Si</span>
+            </td>
+            <td class="element nonmetal" data-num="15" data-symbol="P" data-name="Phosphorus" data-category="Nonmetal">
+              <sup>15</sup><span>P</span>
+            </td>
+            <td class="element nonmetal" data-num="16" data-symbol="S" data-name="Sulfur" data-category="Nonmetal">
+              <sup>16</sup><span>S</span>
+            </td>
+            <td class="element halogen" data-num="17" data-symbol="Cl" data-name="Chlorine" data-category="Halogen">
+              <sup>17</sup><span>Cl</span>
+            </td>
+            <td class="element noble-gas" data-num="18" data-symbol="Ar" data-name="Argon" data-category="Noble Gas">
+              <sup>18</sup><span>Ar</span>
+            </td>
+          </tr>
+
+          <!-- Row 4 -->
+          <tr>
+            <td class="element alkali-metal" data-num="19" data-symbol="K" data-name="Potassium" data-category="Alkali Metal">
+              <sup>19</sup><span>K</span>
+            </td>
+            <td class="element alkaline-earth" data-num="20" data-symbol="Ca" data-name="Calcium" data-category="Alkaline Earth Metal">
+              <sup>20</sup><span>Ca</span>
+            </td>
+            <td class="element transition-metal" data-num="21" data-symbol="Sc" data-name="Scandium" data-category="Transition Metal">
+              <sup>21</sup><span>Sc</span>
+            </td>
+            <td class="element transition-metal" data-num="22" data-symbol="Ti" data-name="Titanium" data-category="Transition Metal">
+              <sup>22</sup><span>Ti</span>
+            </td>
+            <td class="element transition-metal" data-num="23" data-symbol="V" data-name="Vanadium" data-category="Transition Metal">
+              <sup>23</sup><span>V</span>
+            </td>
+            <td class="element transition-metal" data-num="24" data-symbol="Cr" data-name="Chromium" data-category="Transition Metal">
+              <sup>24</sup><span>Cr</span>
+            </td>
+            <td class="element transition-metal" data-num="25" data-symbol="Mn" data-name="Manganese" data-category="Transition Metal">
+              <sup>25</sup><span>Mn</span>
+            </td>
+            <td class="element transition-metal" data-num="26" data-symbol="Fe" data-name="Iron" data-category="Transition Metal">
+              <sup>26</sup><span>Fe</span>
+            </td>
+            <td class="element transition-metal" data-num="27" data-symbol="Co" data-name="Cobalt" data-category="Transition Metal">
+              <sup>27</sup><span>Co</span>
+            </td>
+            <td class="element transition-metal" data-num="28" data-symbol="Ni" data-name="Nickel" data-category="Transition Metal">
+              <sup>28</sup><span>Ni</span>
+            </td>
+            <td class="element transition-metal" data-num="29" data-symbol="Cu" data-name="Copper" data-category="Transition Metal">
+              <sup>29</sup><span>Cu</span>
+            </td>
+            <td class="element transition-metal" data-num="30" data-symbol="Zn" data-name="Zinc" data-category="Transition Metal">
+              <sup>30</sup><span>Zn</span>
+            </td>
+            <td class="element post-transition" data-num="31" data-symbol="Ga" data-name="Gallium" data-category="Post-transition Metal">
+              <sup>31</sup><span>Ga</span>
+            </td>
+            <td class="element metalloid" data-num="32" data-symbol="Ge" data-name="Germanium" data-category="Metalloid">
+              <sup>32</sup><span>Ge</span>
+            </td>
+            <td class="element metalloid" data-num="33" data-symbol="As" data-name="Arsenic" data-category="Metalloid">
+              <sup>33</sup><span>As</span>
+            </td>
+            <td class="element nonmetal" data-num="34" data-symbol="Se" data-name="Selenium" data-category="Nonmetal">
+              <sup>34</sup><span>Se</span>
+            </td>
+            <td class="element halogen" data-num="35" data-symbol="Br" data-name="Bromine" data-category="Halogen">
+              <sup>35</sup><span>Br</span>
+            </td>
+            <td class="element noble-gas" data-num="36" data-symbol="Kr" data-name="Krypton" data-category="Noble Gas">
+              <sup>36</sup><span>Kr</span>
+            </td>
+          </tr>
+
+          <!-- Row 5 -->
+          <tr>
+            <td class="element alkali-metal" data-num="37" data-symbol="Rb" data-name="Rubidium" data-category="Alkali Metal">
+              <sup>37</sup><span>Rb</span>
+            </td>
+            <td class="element alkaline-earth" data-num="38" data-symbol="Sr" data-name="Strontium" data-category="Alkaline Earth Metal">
+              <sup>38</sup><span>Sr</span>
+            </td>
+            <td class="element transition-metal" data-num="39" data-symbol="Y" data-name="Yttrium" data-category="Transition Metal">
+              <sup>39</sup><span>Y</span>
+            </td>
+            <td class="element transition-metal" data-num="40" data-symbol="Zr" data-name="Zirconium" data-category="Transition Metal">
+              <sup>40</sup><span>Zr</span>
+            </td>
+            <td class="element transition-metal" data-num="41" data-symbol="Nb" data-name="Niobium" data-category="Transition Metal">
+              <sup>41</sup><span>Nb</span>
+            </td>
+            <td class="element transition-metal" data-num="42" data-symbol="Mo" data-name="Molybdenum" data-category="Transition Metal">
+              <sup>42</sup><span>Mo</span>
+            </td>
+            <td class="element transition-metal" data-num="43" data-symbol="Tc" data-name="Technetium" data-category="Transition Metal">
+              <sup>43</sup><span>Tc</span>
+            </td>
+            <td class="element transition-metal" data-num="44" data-symbol="Ru" data-name="Ruthenium" data-category="Transition Metal">
+              <sup>44</sup><span>Ru</span>
+            </td>
+            <td class="element transition-metal" data-num="45" data-symbol="Rh" data-name="Rhodium" data-category="Transition Metal">
+              <sup>45</sup><span>Rh</span>
+            </td>
+            <td class="element transition-metal" data-num="46" data-symbol="Pd" data-name="Palladium" data-category="Transition Metal">
+              <sup>46</sup><span>Pd</span>
+            </td>
+            <td class="element transition-metal" data-num="47" data-symbol="Ag" data-name="Silver" data-category="Transition Metal">
+              <sup>47</sup><span>Ag</span>
+            </td>
+            <td class="element transition-metal" data-num="48" data-symbol="Cd" data-name="Cadmium" data-category="Transition Metal">
+              <sup>48</sup><span>Cd</span>
+            </td>
+            <td class="element post-transition" data-num="49" data-symbol="In" data-name="Indium" data-category="Post-transition Metal">
+              <sup>49</sup><span>In</span>
+            </td>
+            <td class="element post-transition" data-num="50" data-symbol="Sn" data-name="Tin" data-category="Post-transition Metal">
+              <sup>50</sup><span>Sn</span>
+            </td>
+            <td class="element metalloid" data-num="51" data-symbol="Sb" data-name="Antimony" data-category="Metalloid">
+              <sup>51</sup><span>Sb</span>
+            </td>
+            <td class="element metalloid" data-num="52" data-symbol="Te" data-name="Tellurium" data-category="Metalloid">
+              <sup>52</sup><span>Te</span>
+            </td>
+            <td class="element halogen" data-num="53" data-symbol="I" data-name="Iodine" data-category="Halogen">
+              <sup>53</sup><span>I</span>
+            </td>
+            <td class="element noble-gas" data-num="54" data-symbol="Xe" data-name="Xenon" data-category="Noble Gas">
+              <sup>54</sup><span>Xe</span>
+            </td>
+          </tr>
+
+          <!-- Row 6 -->
+          <tr>
+            <td class="element alkali-metal" data-num="55" data-symbol="Cs" data-name="Cesium" data-category="Alkali Metal">
+              <sup>55</sup><span>Cs</span>
+            </td>
+            <td class="element alkaline-earth" data-num="56" data-symbol="Ba" data-name="Barium" data-category="Alkaline Earth Metal">
+              <sup>56</sup><span>Ba</span>
+            </td>
+            <td class="element series-range" data-num="57-71" data-symbol="57-71" data-name="Lanthanides (57–71)" data-category="Lanthanide Series">
+              <span class="range-text">57-71</span>
+            </td>
+            <td class="element transition-metal" data-num="72" data-symbol="Hf" data-name="Hafnium" data-category="Transition Metal">
+              <sup>72</sup><span>Hf</span>
+            </td>
+            <td class="element transition-metal" data-num="73" data-symbol="Ta" data-name="Tantalum" data-category="Transition Metal">
+              <sup>73</sup><span>Ta</span>
+            </td>
+            <td class="element transition-metal" data-num="74" data-symbol="W" data-name="Tungsten" data-category="Transition Metal">
+              <sup>74</sup><span>W</span>
+            </td>
+            <td class="element transition-metal" data-num="75" data-symbol="Re" data-name="Rhenium" data-category="Transition Metal">
+              <sup>75</sup><span>Re</span>
+            </td>
+            <td class="element transition-metal" data-num="76" data-symbol="Os" data-name="Osmium" data-category="Transition Metal">
+              <sup>76</sup><span>Os</span>
+            </td>
+            <td class="element transition-metal" data-num="77" data-symbol="Ir" data-name="Iridium" data-category="Transition Metal">
+              <sup>77</sup><span>Ir</span>
+            </td>
+            <td class="element transition-metal" data-num="78" data-symbol="Pt" data-name="Platinum" data-category="Transition Metal">
+              <sup>78</sup><span>Pt</span>
+            </td>
+            <td class="element transition-metal" data-num="79" data-symbol="Au" data-name="Gold" data-category="Transition Metal">
+              <sup>79</sup><span>Au</span>
+            </td>
+            <td class="element transition-metal" data-num="80" data-symbol="Hg" data-name="Mercury" data-category="Transition Metal">
+              <sup>80</sup><span>Hg</span>
+            </td>
+            <td class="element post-transition" data-num="81" data-symbol="Tl" data-name="Thallium" data-category="Post-transition Metal">
+              <sup>81</sup><span>Tl</span>
+            </td>
+            <td class="element post-transition" data-num="82" data-symbol="Pb" data-name="Lead" data-category="Post-transition Metal">
+              <sup>82</sup><span>Pb</span>
+            </td>
+            <td class="element post-transition" data-num="83" data-symbol="Bi" data-name="Bismuth" data-category="Post-transition Metal">
+              <sup>83</sup><span>Bi</span>
+            </td>
+            <td class="element metalloid" data-num="84" data-symbol="Po" data-name="Polonium" data-category="Metalloid">
+              <sup>84</sup><span>Po</span>
+            </td>
+            <td class="element halogen" data-num="85" data-symbol="At" data-name="Astatine" data-category="Halogen">
+              <sup>85</sup><span>At</span>
+            </td>
+            <td class="element noble-gas" data-num="86" data-symbol="Rn" data-name="Radon" data-category="Noble Gas">
+              <sup>86</sup><span>Rn</span>
+            </td>
+          </tr>
+
+          <!-- Row 7 -->
+          <tr>
+            <td class="element alkali-metal" data-num="87" data-symbol="Fr" data-name="Francium" data-category="Alkali Metal">
+              <sup>87</sup><span>Fr</span>
+            </td>
+            <td class="element alkaline-earth" data-num="88" data-symbol="Ra" data-name="Radium" data-category="Alkaline Earth Metal">
+              <sup>88</sup><span>Ra</span>
+            </td>
+            <td class="element series-range" data-num="89-103" data-symbol="89-103" data-name="Actinides (89–103)" data-category="Actinide Series">
+              <span class="range-text">89-103</span>
+            </td>
+            <td class="element transition-metal" data-num="104" data-symbol="Rf" data-name="Rutherfordium" data-category="Transition Metal">
+              <sup>104</sup><span>Rf</span>
+            </td>
+            <td class="element transition-metal" data-num="105" data-symbol="Db" data-name="Dubnium" data-category="Transition Metal">
+              <sup>105</sup><span>Db</span>
+            </td>
+            <td class="element transition-metal" data-num="106" data-symbol="Sg" data-name="Seaborgium" data-category="Transition Metal">
+              <sup>106</sup><span>Sg</span>
+            </td>
+            <td class="element transition-metal" data-num="107" data-symbol="Bh" data-name="Bohrium" data-category="Transition Metal">
+              <sup>107</sup><span>Bh</span>
+            </td>
+            <td class="element transition-metal" data-num="108" data-symbol="Hs" data-name="Hassium" data-category="Transition Metal">
+              <sup>108</sup><span>Hs</span>
+            </td>
+            <td class="element transition-metal" data-num="109" data-symbol="Mt" data-name="Meitnerium" data-category="Transition Metal">
+              <sup>109</sup><span>Mt</span>
+            </td>
+            <td class="element transition-metal" data-num="110" data-symbol="Ds" data-name="Darmstadtium" data-category="Transition Metal">
+              <sup>110</sup><span>Ds</span>
+            </td>
+            <td class="element transition-metal" data-num="111" data-symbol="Rg" data-name="Roentgenium" data-category="Transition Metal">
+              <sup>111</sup><span>Rg</span>
+            </td>
+            <td class="element transition-metal" data-num="112" data-symbol="Cn" data-name="Copernicium" data-category="Transition Metal">
+              <sup>112</sup><span>Cn</span>
+            </td>
+            <td class="element post-transition" data-num="113" data-symbol="Nh" data-name="Nihonium" data-category="Post-transition Metal">
+              <sup>113</sup><span>Nh</span>
+            </td>
+            <td class="element post-transition" data-num="114" data-symbol="Fl" data-name="Flerovium" data-category="Post-transition Metal">
+              <sup>114</sup><span>Fl</span>
+            </td>
+            <td class="element post-transition" data-num="115" data-symbol="Mc" data-name="Moscovium" data-category="Post-transition Metal">
+              <sup>115</sup><span>Mc</span>
+            </td>
+            <td class="element post-transition" data-num="116" data-symbol="Lv" data-name="Livermorium" data-category="Post-transition Metal">
+              <sup>116</sup><span>Lv</span>
+            </td>
+            <td class="element halogen" data-num="117" data-symbol="Ts" data-name="Tennessine" data-category="Halogen">
+              <sup>117</sup><span>Ts</span>
+            </td>
+            <td class="element noble-gas" data-num="118" data-symbol="Og" data-name="Oganesson" data-category="Noble Gas">
+              <sup>118</sup><span>Og</span>
+            </td>
+          </tr>
+
+          <!-- Gap Row -->
+          <tr class="gap-row">
+            <td colspan="18"></td>
+          </tr>
+
+          <!-- Lanthanides (57 - 71) -->
+          <tr>
+            <td class="empty" colspan="2"></td>
+            <td class="element lanthanide" data-num="57" data-symbol="La" data-name="Lanthanum" data-category="Lanthanide">
+              <sup>57</sup><span>La</span>
+            </td>
+            <td class="element lanthanide" data-num="58" data-symbol="Ce" data-name="Cerium" data-category="Lanthanide">
+              <sup>58</sup><span>Ce</span>
+            </td>
+            <td class="element lanthanide" data-num="59" data-symbol="Pr" data-name="Praseodymium" data-category="Lanthanide">
+              <sup>59</sup><span>Pr</span>
+            </td>
+            <td class="element lanthanide" data-num="60" data-symbol="Nd" data-name="Neodymium" data-category="Lanthanide">
+              <sup>60</sup><span>Nd</span>
+            </td>
+            <td class="element lanthanide" data-num="61" data-symbol="Pm" data-name="Promethium" data-category="Lanthanide">
+              <sup>61</sup><span>Pm</span>
+            </td>
+            <td class="element lanthanide" data-num="62" data-symbol="Sm" data-name="Samarium" data-category="Lanthanide">
+              <sup>62</sup><span>Sm</span>
+            </td>
+            <td class="element lanthanide" data-num="63" data-symbol="Eu" data-name="Europium" data-category="Lanthanide">
+              <sup>63</sup><span>Eu</span>
+            </td>
+            <td class="element lanthanide" data-num="64" data-symbol="Gd" data-name="Gadolinium" data-category="Lanthanide">
+              <sup>64</sup><span>Gd</span>
+            </td>
+            <td class="element lanthanide" data-num="65" data-symbol="Tb" data-name="Terbium" data-category="Lanthanide">
+              <sup>65</sup><span>Tb</span>
+            </td>
+            <td class="element lanthanide" data-num="66" data-symbol="Dy" data-name="Dysprosium" data-category="Lanthanide">
+              <sup>66</sup><span>Dy</span>
+            </td>
+            <td class="element lanthanide" data-num="67" data-symbol="Ho" data-name="Holmium" data-category="Lanthanide">
+              <sup>67</sup><span>Ho</span>
+            </td>
+            <td class="element lanthanide" data-num="68" data-symbol="Er" data-name="Erbium" data-category="Lanthanide">
+              <sup>68</sup><span>Er</span>
+            </td>
+            <td class="element lanthanide" data-num="69" data-symbol="Tm" data-name="Thulium" data-category="Lanthanide">
+              <sup>69</sup><span>Tm</span>
+            </td>
+            <td class="element lanthanide" data-num="70" data-symbol="Yb" data-name="Ytterbium" data-category="Lanthanide">
+              <sup>70</sup><span>Yb</span>
+            </td>
+            <td class="element lanthanide" data-num="71" data-symbol="Lu" data-name="Lutetium" data-category="Lanthanide">
+              <sup>71</sup><span>Lu</span>
+            </td>
+            <td class="empty"></td>
+          </tr>
+
+          <!-- Actinides (89 - 103) -->
+          <tr>
+            <td class="empty" colspan="2"></td>
+            <td class="element actinide" data-num="89" data-symbol="Ac" data-name="Actinium" data-category="Actinide">
+              <sup>89</sup><span>Ac</span>
+            </td>
+            <td class="element actinide" data-num="90" data-symbol="Th" data-name="Thorium" data-category="Actinide">
+              <sup>90</sup><span>Th</span>
+            </td>
+            <td class="element actinide" data-num="91" data-symbol="Pa" data-name="Protactinium" data-category="Actinide">
+              <sup>91</sup><span>Pa</span>
+            </td>
+            <td class="element actinide" data-num="92" data-symbol="U" data-name="Uranium" data-category="Actinide">
+              <sup>92</sup><span>U</span>
+            </td>
+            <td class="element actinide" data-num="93" data-symbol="Np" data-name="Neptunium" data-category="Actinide">
+              <sup>93</sup><span>Np</span>
+            </td>
+            <td class="element actinide" data-num="94" data-symbol="Pu" data-name="Plutonium" data-category="Actinide">
+              <sup>94</sup><span>Pu</span>
+            </td>
+            <td class="element actinide" data-num="95" data-symbol="Am" data-name="Americium" data-category="Actinide">
+              <sup>95</sup><span>Am</span>
+            </td>
+            <td class="element actinide" data-num="96" data-symbol="Cm" data-name="Curium" data-category="Actinide">
+              <sup>96</sup><span>Cm</span>
+            </td>
+            <td class="element actinide" data-num="97" data-symbol="Bk" data-name="Berkelium" data-category="Actinide">
+              <sup>97</sup><span>Bk</span>
+            </td>
+            <td class="element actinide" data-num="98" data-symbol="Cf" data-name="Californium" data-category="Actinide">
+              <sup>98</sup><span>Cf</span>
+            </td>
+            <td class="element actinide" data-num="99" data-symbol="Es" data-name="Einsteinium" data-category="Actinide">
+              <sup>99</sup><span>Es</span>
+            </td>
+            <td class="element actinide" data-num="100" data-symbol="Fm" data-name="Fermium" data-category="Actinide">
+              <sup>100</sup><span>Fm</span>
+            </td>
+            <td class="element actinide" data-num="101" data-symbol="Md" data-name="Mendelevium" data-category="Actinide">
+              <sup>101</sup><span>Md</span>
+            </td>
+            <td class="element actinide" data-num="102" data-symbol="No" data-name="Nobelium" data-category="Actinide">
+              <sup>102</sup><span>No</span>
+            </td>
+            <td class="element actinide" data-num="103" data-symbol="Lr" data-name="Lawrencium" data-category="Actinide">
+              <sup>103</sup><span>Lr</span>
+            </td>
+            <td class="empty"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Info Box / Modal for Element Details -->
+  <div class="info-bar" id="infoBar">
+    <p id="infoText">Kisi bhi element par click ya hover karein uski detail dekhne ke liye.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
